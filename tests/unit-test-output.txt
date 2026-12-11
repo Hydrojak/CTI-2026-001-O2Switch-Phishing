@@ -1,0 +1,15 @@
+test_bundle_references (test_repository.RepositoryTests.test_bundle_references) ... ok
+test_csv (test_repository.RepositoryTests.test_csv) ... ok
+test_diagrams (test_repository.RepositoryTests.test_diagrams) ... ok
+test_domain_regex (test_repository.RepositoryTests.test_domain_regex) ... ok
+test_manifest (test_repository.RepositoryTests.test_manifest) ... ok
+test_mime (test_repository.RepositoryTests.test_mime) ... ok
+test_sigma (test_repository.RepositoryTests.test_sigma) ... ok
+test_svg (test_repository.RepositoryTests.test_svg) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.019s
+
+OK
+a: OK
+a: FAIL

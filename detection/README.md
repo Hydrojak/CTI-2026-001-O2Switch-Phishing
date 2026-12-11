@@ -1,0 +1,2 @@
+# Detection / Détection
+YARA reproduces the tested logic (author metadata removed for anonymity). Scan raw EML and decoded MIME separately. Sigma is experimental and targets a custom normalized email event: XMailer is a string, Urls is a string or backend-supported list including body and unsubscribe URLs. Map fields and test in your SIEM before deploying; no backend validation performed. Domain regex is for existing DNS logs only. / YARA reprend la logique testée ; Sigma nécessite un mapping et une validation SIEM. Ne pas générer de noms à partir du motif.

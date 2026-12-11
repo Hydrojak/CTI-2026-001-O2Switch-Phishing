@@ -1,0 +1,14 @@
+type,value,confidence,use,context
+domain,led24.koeln,medium,context,Payment destination parent; historical legitimate use
+domain,nexmta.com,high,context,Tracking and unsubscribe references; intent unknown
+domain,evablut.com,low,context,Declared sender; possible spoofing
+ipv4,8.219.25.26,medium,context,Observed shared SMTP relay
+ipv4,172.67.133.41,low,context,Shared edge
+ipv4,104.21.5.73,low,context,Shared edge
+mailer,Mugiwara Mailer V3,medium,combined-alert,Untrusted header
+sha256,eac23f17d860c9300de51d9261788aeb2fdbabbb8c7b49745fff7ac5716a85db,high,exact-match,Original EML
+sha256,01c595bbc0ee736eef2a3ebf2377c803c0b467551ad9f24d47a468bb182a3103,high,exact-match,Decoded HTML
+sha256,886519a4b1e848da023ab69429ca90cc757645c7e348f9125e37fea4563b4790,low,context,Possibly legitimate logo
+uri_path,/mailer-events/,medium,combined-alert,Tracking path
+html_artifact,ENCARC MONTANT,medium,combined-alert,Template comment
+html_artifact,BARRE BLANCHE HEADER,medium,combined-alert,Template comment

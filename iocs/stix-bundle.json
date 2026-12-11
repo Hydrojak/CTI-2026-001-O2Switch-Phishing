@@ -1,0 +1,103 @@
+{
+  "type": "bundle",
+  "id": "bundle--91d5c617-6a06-485e-ab8a-bddc8c1be413",
+  "objects": [
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--5b8e3ebb-a42e-411c-a0d0-91dbafe2eb17",
+      "value": "led24.koeln"
+    },
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--f2908ed4-17a3-498f-afa7-cd68cd5035c6",
+      "value": "nexmta.com"
+    },
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--e89eff60-47a7-481e-9b01-41dcd0ada03b",
+      "value": "evablut.com"
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--b0fc08b9-fc82-4a48-9e9e-56052d5b9fd5",
+      "value": "8.219.25.26"
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--a88908d3-ef1d-4616-b4d4-32267dfe72c3",
+      "value": "172.67.133.41"
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--3266cb26-423b-4075-9ecf-d2d442a287b4",
+      "value": "104.21.5.73"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--17bc5b6d-f1e7-4548-9240-d9ffb80785d5",
+      "created": "2026-12-11T00:00:00.000Z",
+      "modified": "2026-12-11T00:00:00.000Z",
+      "name": "Original EML",
+      "description": "Exact sample fingerprint; reported from local transcript.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "pattern": "[file:hashes.'SHA-256' = 'eac23f17d860c9300de51d9261788aeb2fdbabbb8c7b49745fff7ac5716a85db']",
+      "valid_from": "2026-12-11T00:00:00.000Z",
+      "confidence": 90
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8d2e8310-43ef-4c56-8071-440dad1a9c00",
+      "created": "2026-12-11T00:00:00.000Z",
+      "modified": "2026-12-11T00:00:00.000Z",
+      "name": "Decoded HTML",
+      "description": "Exact sample fingerprint; reported from local transcript.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "pattern": "[file:hashes.'SHA-256' = '01c595bbc0ee736eef2a3ebf2377c803c0b467551ad9f24d47a468bb182a3103']",
+      "valid_from": "2026-12-11T00:00:00.000Z",
+      "confidence": 90
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--ec98feeb-bae7-4fbc-b614-a9fc8b3ca874",
+      "hashes": {
+        "SHA-256": "886519a4b1e848da023ab69429ca90cc757645c7e348f9125e37fea4563b4790"
+      }
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--048de87d-209e-4f87-86f7-cc30c1e5cc6e",
+      "created": "2026-12-11T00:00:00.000Z",
+      "modified": "2026-12-11T00:00:00.000Z",
+      "content": "Contextual observables are not standalone malicious indicators. One confirmed message; attribution unknown. / Observables contextuels, attribution inconnue.",
+      "object_refs": [
+        "domain-name--5b8e3ebb-a42e-411c-a0d0-91dbafe2eb17",
+        "domain-name--f2908ed4-17a3-498f-afa7-cd68cd5035c6",
+        "domain-name--e89eff60-47a7-481e-9b01-41dcd0ada03b",
+        "ipv4-addr--b0fc08b9-fc82-4a48-9e9e-56052d5b9fd5",
+        "ipv4-addr--a88908d3-ef1d-4616-b4d4-32267dfe72c3",
+        "ipv4-addr--3266cb26-423b-4075-9ecf-d2d442a287b4",
+        "indicator--17bc5b6d-f1e7-4548-9240-d9ffb80785d5",
+        "indicator--8d2e8310-43ef-4c56-8071-440dad1a9c00",
+        "file--ec98feeb-bae7-4fbc-b614-a9fc8b3ca874"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+title: Suspected O2switch Impersonation Mail
+id: 4af881ea-0e61-4d7b-bf74-145bf4a02fd6
+status: experimental
+description: Correlates declared mailer with tracking reference in normalized email events.
+date: 2026-12-11
+logsource:
+    category: email
+    product: generic
+detection:
+    mailer:
+        XMailer|contains: 'Mugiwara Mailer V3'
+    tracking:
+        Urls|contains: 'nexmta.com/mailer-events/'
+    condition: mailer and tracking
+falsepositives:
+    - Legitimate testing or shared mailer infrastructure
+level: medium

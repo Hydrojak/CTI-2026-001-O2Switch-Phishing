@@ -1,0 +1,2 @@
+X-Mailer: Mugiwara Mailer V3
+Reference: nexmta.com/mailer-events/

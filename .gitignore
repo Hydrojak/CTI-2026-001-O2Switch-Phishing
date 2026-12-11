@@ -1,0 +1,9 @@
+*.eml
+*.tar.gz
+*.pcap
+private/
+evidence/
+extracted/
+osint-passive/
+__pycache__/
+.env
